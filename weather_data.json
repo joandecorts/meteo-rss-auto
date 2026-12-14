@@ -2,26 +2,26 @@
   "XJ": {
     "station_name": "Girona",
     "station_code": "XJ",
-    "periode": "17:00 - 17:30",
-    "tm": 11.5,
-    "tx": 13.8,
-    "tn": 9.9,
-    "hr": 75.0,
+    "periode": "17:30 - 18:00",
+    "tm": 9.1,
+    "tx": 9.8,
+    "tn": 8.6,
+    "hr": 86.0,
     "ppt": 0.0,
-    "vvm": 1.4,
-    "dvm": 37.0,
-    "vvx": 5.4,
-    "pm": 1025.9,
-    "rs": 3.0
+    "vvm": 3.6,
+    "dvm": 291.0,
+    "vvx": 9.0,
+    "pm": 1026.3,
+    "rs": 0.0
   },
   "UO": {
     "station_name": "Fornells de la Selva",
     "station_code": "UO",
-    "periode": "17:00 - 17:30",
-    "tm": 11.1,
-    "tx": 11.9,
-    "tn": 9.0,
-    "hr": 84.0,
+    "periode": "17:30 - 18:00",
+    "tm": 8.9,
+    "tx": 10.1,
+    "tn": 8.3,
+    "hr": 88.0,
     "ppt": 0.0
   }
 }
