@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-17 22:42:25",
+    "generated_at": "2026-12-17 23:12:48",
     "timezone": "UTC",
     "note": "Les hores estan en UTC. Per hora local: +1h (hivern) o +2h (estiu)",
     "total_stations": 2
@@ -507,23 +507,34 @@
           "tn": 9.4,
           "hr": 96.0,
           "ppt": 0.0
+        },
+        {
+          "station_name": "Fornells de la Selva",
+          "date": "2026-12-17",
+          "period": "22:30 - 23:00",
+          "period_utc": "22:30 - 23:00",
+          "tm": 9.8,
+          "tx": 10.0,
+          "tn": 9.5,
+          "hr": 97.0,
+          "ppt": 0.0
         }
       ],
       "summary": {
         "station_name": "Fornells de la Selva",
         "date": "2026-12-17",
         "date_spanish": "17/12/2026",
-        "last_period": "22:00 - 22:30",
-        "last_period_utc": "22:00 - 22:30",
-        "updated_at": "22:42",
-        "total_periods": 45,
+        "last_period": "22:30 - 23:00",
+        "last_period_utc": "22:30 - 23:00",
+        "updated_at": "23:12",
+        "total_periods": 46,
         "max_temp": 14.0,
         "min_temp": 4.3,
         "total_rain": 10.399999999999999,
         "periods_with_data": {
-          "temp_max": 45,
-          "temp_min": 45,
-          "rain": 45
+          "temp_max": 46,
+          "temp_min": 46,
+          "rain": 46
         },
         "timezone_note": "Les hores estan en UTC (Temps Universal Coordinat). Per obtenir l'hora local, suma 1 hora (hivern) o 2 hores (estiu)."
       }
@@ -1254,23 +1265,39 @@
           "vvx": 7.9,
           "pm": 1007.5,
           "rs": 0.0
+        },
+        {
+          "station_name": "Girona",
+          "date": "2026-12-17",
+          "period": "22:30 - 23:00",
+          "period_utc": "22:30 - 23:00",
+          "tm": 10.1,
+          "tx": 10.4,
+          "tn": 9.9,
+          "hr": 100.0,
+          "ppt": 0.0,
+          "vvm": 5.0,
+          "dvm": 182.0,
+          "vvx": 9.7,
+          "pm": 1007.5,
+          "rs": 0.0
         }
       ],
       "summary": {
         "station_name": "Girona",
         "date": "2026-12-17",
         "date_spanish": "17/12/2026",
-        "last_period": "22:00 - 22:30",
-        "last_period_utc": "22:00 - 22:30",
-        "updated_at": "22:42",
-        "total_periods": 45,
+        "last_period": "22:30 - 23:00",
+        "last_period_utc": "22:30 - 23:00",
+        "updated_at": "23:12",
+        "total_periods": 46,
         "max_temp": 14.1,
         "min_temp": 2.6,
         "total_rain": 11.9,
         "periods_with_data": {
-          "temp_max": 45,
-          "temp_min": 45,
-          "rain": 45
+          "temp_max": 46,
+          "temp_min": 46,
+          "rain": 46
         },
         "timezone_note": "Les hores estan en UTC (Temps Universal Coordinat). Per obtenir l'hora local, suma 1 hora (hivern) o 2 hores (estiu)."
       }
