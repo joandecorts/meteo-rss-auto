@@ -1,4 +1,4 @@
-=== INICI: 2026-12-17 20:12:36 UTC ===
+=== INICI: 2026-12-17 20:42:29 UTC ===
 
 🚀 GENERADOR RSS METEOCAT - DEFINITIU
 ============================================================
@@ -7,7 +7,7 @@
 ============================================================
 📡 Processant: Girona [XJ]
 🌐 Connectant a Girona...
-📊 41 files trobades
+📊 42 files trobades
 📋 Columnes detectades (11):
    [0] PeríodeTU
    [1] TM°C
@@ -21,24 +21,24 @@
    [9] PMhPa
    [10] RSW/m2
 🔍 Mapeig de columnes: {'periode': 0, 'tm': 1, 'tx': 2, 'tn': 3, 'hr': 4, 'ppt': 5, 'vvm': 6, 'dvm': 7, 'vvx': 8, 'pm': 9, 'rs': 10}
-✅ Dades RECENTS trobades: 19:30 - 20:00
+✅ Dades RECENTS trobades: 20:00 - 20:30
 📊 Dades extretes:
-   • tm: 11.5
-   • tx: 11.6
-   • tn: 11.4
+   • tm: 11.2
+   • tx: 11.4
+   • tn: 11.1
    • hr: 100.0
-   • ppt: 0.3
-   • vvm: 2.5
-   • dvm: 140.0
-   • vvx: 7.9
-   • pm: 1008.3
+   • ppt: 0.1
+   • vvm: 4.0
+   • dvm: 139.0
+   • vvx: 8.6
+   • pm: 1008.2
    • rs: 0.0
 ✅ Girona actualitzada
 
 ============================================================
 📡 Processant: Fornells de la Selva [UO]
 🌐 Connectant a Fornells de la Selva...
-📊 41 files trobades
+📊 42 files trobades
 📋 Columnes detectades (6):
    [0] PeríodeTU
    [1] TM°C
@@ -47,13 +47,13 @@
    [4] HRM%
    [5] PPTmm
 🔍 Mapeig de columnes: {'periode': 0, 'tm': 1, 'tx': 2, 'tn': 3, 'hr': 4, 'ppt': 5}
-✅ Dades RECENTS trobades: 19:30 - 20:00
+✅ Dades RECENTS trobades: 20:00 - 20:30
 📊 Dades extretes:
    • tm: 11.3
-   • tx: 11.5
-   • tn: 11.2
+   • tx: 11.3
+   • tn: 11.1
    • hr: 98.0
-   • ppt: 0.2
+   • ppt: 0.1
 ✅ Fornells de la Selva actualitzada
 ✅ Afegida al RSS: Girona
 ✅ Afegida al RSS: Fornells de la Selva
