@@ -19,7 +19,7 @@ jobs:
     
     steps:
       # 1. DESCARREGA REPOSITORI
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       
       # 2. IDENTIFICA ORIGEN DEL TRIGGER
       - name: Identificar origen de l'execució
@@ -52,7 +52,7 @@ jobs:
           echo "SHA: ${{ github.sha }}"
       
       # 3. CONFIGURA PYTHON
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.10"
       
@@ -78,7 +78,7 @@ jobs:
           ls -la *.html *.rss 2>/dev/null || echo "No s'han generat arxius"
       
       # 7. PUJA A GH-PAGES
-      - uses: peaceiris/actions-gh-pages@v3
+      - uses: peaceiris/actions-gh-pages@v4.1.0
         with:
           github_token: ${{ secrets.METEO_RSS_PAT }}
           publish_dir: .                # Puja TOT
